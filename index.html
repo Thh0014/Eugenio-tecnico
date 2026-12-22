@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eugênio Refrigerações | Técnico Profissional de Ar-Condicionado em Nova Cruz - RN</title>
+  <meta name="description" content="Instalação, higienização, manutenção e recarga de gás de ar-condicionado em Nova Cruz - RN e região. Atendimento residencial e comercial.">
+  <style>
+    :root {
+      --azul-profundo: #081c36;
+      --azul-corporativo: #10325e;
+      --azul-destaque: #0284c7;
+      --ciano-suave: #e0f2fe;
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+      --fundo: #f8fafc;
+      --superficie: #ffffff;
+      --borda: #e2e8f0;
+      --texto: #1e293b;
+      --texto-suave: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--fundo);
+      color: var(--texto);
+      line-height: 1.65;
+    }
+
+    /* Barra superior */
+    nav {
+      background: var(--azul-profundo);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.2px;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: #38bdf8;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    /* Hero */
+    header {
+      background: linear-gradient(135deg, var(--azul-profundo) 0%, var(--azul-corporativo) 100%);
+      color: #fff;
+      padding: 4.5rem 1.25rem 5rem;
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.16);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+
+    header p {
+      max-width: 660px;
+      margin: 0 auto 2rem;
+      font-size: 1.08rem;
+      color: #e2e8f0;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--whatsapp);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.9rem 1.7rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.9rem 1.5rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Faixa de diferenciais */
+    .trust-strip {
+      max-width: 1000px;
+      margin: -2rem auto 0;
+      padding: 0 1.25rem;
+    }
+
+    .trust-grid {
+      background: var(--superficie);
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.25rem;
+      box-shadow: 0 10px 25px rgba(8, 28, 54, 0.06);
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--azul-profundo);
+      font-size: 0.98rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .trust-item span {
+      font-size: 0.88rem;
+      color: var(--texto-suave);
+    }
+
+    /* Conteúdo principal */
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem 2rem;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section-header h2 {
+      color: var(--azul-profundo);
+      font-size: 1.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--texto-suave);
+      font-size: 1rem;
+    }
+
+    /* Cards de serviços */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4.5rem;
+    }
+
+    .card {
+      background: var(--superficie);
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 1.75rem;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(8, 28, 54, 0.07);
+      border-color: #bae6fd;
+    }
+
+    .card-num {
+      display: inline-block;
+      background: var(--ciano-suave);
+      color: var(--azul-destaque);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      color: var(--azul-profundo);
+      font-size: 1.15rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .card p {
+      color: var(--texto-suave);
+      font-size: 0.94rem;
+    }
+
+    /* Processo de atendimento */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 4.5rem;
+    }
+
+    .step {
+      background: var(--superficie);
+      border-left: 4px solid var(--azul-destaque);
+      border-radius: 8px;
+      padding: 1.35rem 1.4rem;
+      box-shadow: 0 2px 8px rgba(8, 28, 54, 0.04);
+    }
+
+    .step strong {
+      display: block;
+      color: var(--azul-profundo);
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+    }
+
+    .step p {
+      color: var(--texto-suave);
+      font-size: 0.92rem;
+    }
+
+    /* Seção de contato / CTA */
+    .cta-box {
+      background: var(--azul-profundo);
+      color: #fff;
+      border-radius: 14px;
+      padding: 3rem 1.5rem;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .cta-box h2 {
+      font-size: 1.8rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .cta-box p {
+      max-width: 600px;
+      margin: 0 auto 1.75rem;
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    .cta-meta {
+      margin-top: 1.25rem;
+      font-size: 0.88rem;
+      color: #94a3b8;
+    }
+
+    /* Rodapé */
+    footer {
+      border-top: 1px solid var(--borda);
+      background: var(--superficie);
+      text-align: center;
+      padding: 2rem 1.25rem;
+      color: var(--texto-suave);
+      font-size: 0.88rem;
+    }
+
+    footer strong {
+      color: var(--azul-profundo);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+      header {
+        padding: 3.5rem 1.25rem 4rem;
+      }
+      .cta-box {
+        padding: 2.25rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#">Eugênio <span>Refrigerações</span></a>
+      <div class="nav-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#atendimento">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="hero-inner">
+      <span class="badge">Atendimento em Nova Cruz - RN e região</span>
+      <h1>Climatização com padrão técnico, segurança e garantia.</h1>
+      <p>Instalação, higienização, manutenção preventiva e corretiva de ar-condicionado para residências, comércios e escritórios.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://wa.me/558494291732?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Nova%20Cruz%20-%20RN." target="_blank" rel="noopener">
+          Solicitar orçamento no WhatsApp
+        </a>
+        <a class="btn-secondary" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="trust-strip" aria-label="Diferenciais">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <strong>Atendimento Local</strong>
+        <span>Nova Cruz - RN e cidades vizinhas</span>
+      </div>
+      <div class="trust-item">
+        <strong>Serviço com Garantia</strong>
+        <span>Execução limpa e dentro das normas</span>
+      </div>
+      <div class="trust-item">
+        <strong>Diagnóstico Técnico</strong>
+        <span>Identificação precisa antes do reparo</span>
+      </div>
+      <div class="trust-item">
+        <strong>Residencial e Comercial</strong>
+        <span>Split, inverter e sistemas leves</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="servicos">
+      <div class="section-header">
+        <h2>Nossos Serviços</h2>
+        <p>Soluções completas para manter seu equipamento funcionando com eficiência, economia de energia e ar mais saudável.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="card">
+          <span class="card-num">01</span>
+          <h3>Instalação de Ar-Condicionado</h3>
+          <p>Montagem completa de aparelhos Split e Inverter, respeitando o padrão do fabricante para preservar a garantia e o desempenho.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-num">02</span>
+          <h3>Limpeza e Higienização</h3>
+          <p>Higienização técnica de evaporadora e condensadora para eliminar fungos, poeira e odores, reduzindo o consumo elétrico.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-num">03</span>
+          <h3>Manutenção e Conserto</h3>
+          <p>Reparo de placas, capacitores, sensores, motores, drenagem e falhas de refrigeração com transparência no orçamento.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-num">04</span>
+          <h3>Vazamentos e Carga de Gás</h3>
+          <p>Teste de estanqueidade para localizar e corrigir vazamentos antes da reposição do fluido refrigerante adequado ao modelo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="atendimento">
+      <div class="section-header">
+        <h2>Como funciona o atendimento</h2>
+        <p>Processo simples e direto para agendar sua visita técnica sem complicação.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step">
+          <strong>1. Contato pelo WhatsApp</strong>
+          <p>Informe o tipo de serviço ou problema apresentado pelo equipamento e seu bairro em Nova Cruz.</p>
+        </div>
+        <div class="step">
+          <strong>2. Orçamento e Agendamento</strong>
+          <p>Alinhamos a estimativa inicial e definimos o melhor dia e horário para a visita técnica.</p>
+        </div>
+        <div class="step">
+          <strong>3. Execução e Teste</strong>
+          <p>Realizamos o serviço com organização, conferência de pressão/temperatura e orientações de uso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="cta-box">
+      <h2>Precisa de um técnico em Nova Cruz - RN?</h2>
+      <p>Entre em contato agora para solicitar um orçamento ou agendar uma avaliação técnica para sua residência ou empresa.</p>
+      <a class="btn-primary" href="https://wa.me/558494291732?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20t%C3%A9cnica%20em%20Nova%20Cruz%20-%20RN." target="_blank" rel="noopener">
+        Falar com o técnico
+      </a>
+      <div class="cta-meta">Atendimento sob agendamento • Nova Cruz - RN e região</div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Eugênio Refrigerações</strong> — Nova Cruz, RN</p>
+    <p>© 2026 Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
